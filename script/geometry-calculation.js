@@ -5,5 +5,11 @@ document.getElementById('btn-triangle').addEventListener('click',function(){
     //get to height value
     const triangleHeight = document.getElementById('height').value;
 
+        //convert to float
+        const base = parseFloat(triangleBase);
+        const height = parseFloat(triangleHeight);
+        
+        //Calculate to area of Triangle
+        const area = 0.5 * base * height;
 
 })
