@@ -11,5 +11,7 @@ document.getElementById('btn-triangle').addEventListener('click',function(){
         
         //Calculate to area of Triangle
         const area = 0.5 * base * height;
-
+       //Output area 
+       const Output = document.getElementById('output');
+       Output.innerText = area;
 })
