@@ -15,3 +15,11 @@ document.getElementById('btn-triangle').addEventListener('click',function(){
        const Output = document.getElementById('output');
        Output.innerText = area;
 })
+
+//Rectangle Calculation
+function rectangleCalculation(){
+    // get width to input felid
+    const rectangleWidth = document.getElementById('width').value;
+    const width = parseFloat(rectangleWidth);
+
+}
