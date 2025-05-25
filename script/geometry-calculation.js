@@ -21,5 +21,9 @@ function rectangleCalculation(){
     // get width to input felid
     const rectangleWidth = document.getElementById('width').value;
     const width = parseFloat(rectangleWidth);
+    //get Length to input  felid
+    const rectangleLength = document.getElementById('length').value;
+    const length = parseFloat(rectangleLength) 
+
 
 }
