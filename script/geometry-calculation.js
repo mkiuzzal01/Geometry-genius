@@ -25,5 +25,10 @@ function rectangleCalculation(){
     const rectangleLength = document.getElementById('length').value;
     const length = parseFloat(rectangleLength) 
 
-
+    //Area calculate
+    const area = width*length;
+    console.log(area);
+    //output area
+    const Output = document.getElementById('output');
+    Output.innerText = area;
 }
