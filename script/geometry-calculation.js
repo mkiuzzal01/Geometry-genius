@@ -32,3 +32,14 @@ function rectangleCalculation(){
     const Output = document.getElementById('output');
     Output.innerText = area;
 }
+//Parallelogram
+function parallelogramCalculation(){
+    // get base to input felid
+    const ParallelogramBase = document.getElementById('baseParallelogram').value;
+    const base = parseFloat(ParallelogramBase);
+    //get height to input felid
+    const ParallelogramHeight = document.getElementById('heightParallelogram').value;
+    const height = parseFloat(ParallelogramHeight);
+
+
+}
