@@ -41,5 +41,8 @@ function parallelogramCalculation(){
     const ParallelogramHeight = document.getElementById('heightParallelogram').value;
     const height = parseFloat(ParallelogramHeight);
 
-
-}
+    //area of perallelogram
+    const area = base * height;
+    //output of perallelogram
+    const Output = document.getElementById('output');
+    Output.innerText = area;
