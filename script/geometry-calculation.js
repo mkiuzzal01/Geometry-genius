@@ -46,3 +46,11 @@ function parallelogramCalculation(){
     //output of perallelogram
     const Output = document.getElementById('output');
     Output.innerText = area;
+}
+
+//==================================================================
+//get input function 
+function getInputValue(elementID){
+    const inputValue = document.getElementById(elementID).value;
+    const convertValue = parseFloat(inputValue);
+    return convertValue;
