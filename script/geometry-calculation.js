@@ -54,3 +54,11 @@ function getInputValue(elementID){
     const inputValue = document.getElementById(elementID).value;
     const convertValue = parseFloat(inputValue);
     return convertValue;
+}
+//Display input function
+function displayInputValue(elementID,Area){
+    const setInputValue = document.getElementById(elementID);
+    setInputValue.innerText = Area;
+    return setInputValue;
+    
+}
