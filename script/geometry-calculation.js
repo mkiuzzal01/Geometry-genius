@@ -62,3 +62,12 @@ function displayInputValue(elementID,Area){
     return setInputValue;
     
 }
+
+//Rhombus
+function rhombusAreaCalculate(){
+    //get input value
+    const base = getInputValue('baseRhombus');
+    const height = getInputValue('heightRhombus');
+    //calculate input value
+
+}
