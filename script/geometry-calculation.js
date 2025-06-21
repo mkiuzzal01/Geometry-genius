@@ -69,5 +69,9 @@ function rhombusAreaCalculate(){
     const base = getInputValue('baseRhombus');
     const height = getInputValue('heightRhombus');
     //calculate input value
+    const area = 0.5*base*height;
+
+    //display input value
+    displayInputValue('output', area);
 
 }
