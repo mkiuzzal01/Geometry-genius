@@ -78,5 +78,7 @@ function rhombusAreaCalculate(){
 //Pentagon
 function areaCalculationPentagon(){
     const base = getInputValue('basePentagon');
+    const height = getInputValue('heightPentagon');
+
 
 }
