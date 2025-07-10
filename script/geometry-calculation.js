@@ -80,5 +80,8 @@ function areaCalculationPentagon(){
     const base = getInputValue('basePentagon');
     const height = getInputValue('heightPentagon');
 
+    const Area = 0.5*base*height;
+
+    displayInputValue('output',Area);
 
 }
