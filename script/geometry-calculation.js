@@ -85,3 +85,10 @@ function areaCalculationPentagon(){
     displayInputValue('output',Area);
 
 }
+//Ellipse
+document.getElementById('btn-ellipse').addEventListener('click',function(){
+    const aValue = getInputValue('areaEllipse');
+    const bValue = getInputValue('baseEllipse');
+    const Area = Math.PI*aValue*bValue;
+
+})
