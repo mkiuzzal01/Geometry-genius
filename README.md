@@ -18,3 +18,6 @@ An interactive geometry area calculator built with HTML5, Tailwind CSS, DaisyUI,
 - `index.html` — Responsive 6-card shape grid and calculation result panel
 - `script/geometry-calculation.js` — Event listeners and area calculation handlers
 - `images/` — Diagrams for each geometric shape
+
+## Run Locally
+Open `index.html` directly in any modern web browser.
